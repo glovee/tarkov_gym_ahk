@@ -2,7 +2,7 @@
 
 This script was written in AutoHotkey.
 Current as of December 2026.
-To use it, you will need AutoHotkey (v2) and this script.
+To use it, you will need AutoHotkey (v2) and this script (tarkov_gym_main.ahk).
 Quick start:
 1) Run the script
 2) Click "Start training"
@@ -17,7 +17,7 @@ I’d appreciate a star.
 
 Этот скрипт был написан на языке AutoHotkey.
 Актуален на декабрь 2026 года.
-Для использования вам понадобится сам AutoHotkey (v2) и этот скрипт.
+Для использования вам понадобится сам AutoHotkey (v2) и этот скрипт (tarkov_gym_main.ahk).
 Быстрый старт:
 1) Запустите скрипт
 2) Нажмите "Начать тренировку"
