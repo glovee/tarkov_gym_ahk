@@ -2,6 +2,8 @@
 
 EN
 
+Script for automation skill checks in gym in Tarkov.
+
 This script was written in AutoHotkey.
 
 Current as of December 2026.
@@ -21,6 +23,8 @@ I’d appreciate a star.
 ====================================================================
 
 RU
+
+Скрипт для автоматического прохождения проверок реакции в качалке в Таркове.
 
 Этот скрипт был написан на языке AutoHotkey.
 
