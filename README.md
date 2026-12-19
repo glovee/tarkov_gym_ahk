@@ -8,9 +8,12 @@ This script was written in AutoHotkey.
 
 Current as of December 2026.
 
-To use it, you will need AutoHotkey (v2) and this script (tarkov_gym_main.ahk).
-
 Quick start:
+
+Option 1 - To use it, you will need AutoHotkey (v2) and this script (tarkov_gym_main.ahk).
+
+Option 2 - Install .exe file.
+
 1) Run the script
 2) Click "Start training"
 3) Press F8
@@ -30,9 +33,12 @@ RU
 
 Актуален на декабрь 2026 года.
 
-Для использования вам понадобится сам AutoHotkey (v2) и этот скрипт (tarkov_gym_main.ahk).
-
 Быстрый старт:
+
+Вариант 1 — Для использования вам потребуется AutoHotkey (v2) и этот скрипт (tarkov_gym_main.ahk).
+
+Вариант 2 — Установите файл .exe.
+
 1) Запустите скрипт
 2) Нажмите "Начать тренировку"
 3) Нажмите F8
